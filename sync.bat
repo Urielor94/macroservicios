@@ -5,7 +5,7 @@ REM Con actualización de archivos HTML principales
 REM =====================================================
 
 REM Cambiar a la carpeta del proyecto
-cd /d "C:\Users\USUARIO\Documents\Netlify\Macroservicios"
+cd /d "C:\Users\USUARIO\Documents\Union de Aplicaciones Netlify\Macroservicios"
 
 REM Verificar si git está inicializado
 if not exist ".git" (
